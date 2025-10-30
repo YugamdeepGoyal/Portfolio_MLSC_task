@@ -1,0 +1,9 @@
+.nav-b:hover{
+    transform: translateY(-2px);
+    background-color: red;
+}
+.main_title{
+    font-weight: bold;
+    font-style:italic;
+    font-family: Cascadia Code PL;
+}
